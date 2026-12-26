@@ -15,6 +15,8 @@ type KernelService = {
 type Bindings = {
   KERNEL_SERVICE?: KernelService;
   KERNEL_URL?: string;
+  PLANETARY_MODE?: string;
+  UMBRELLA_ENFORCEMENT?: string;
 };
 
 type KernelResult = {
